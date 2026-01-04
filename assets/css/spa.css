@@ -1,0 +1,281 @@
+:root {
+    --primary-color: #A9A48F;
+    --background-color: #EFEBE0;
+    --light-bg-color: #E6E1D1;
+    --accent-color: #1a1a1a;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Playfair Display', serif;
+    background-color: #fff;
+    color: var(--accent-color);
+}
+
+/* ===========================================
+   🔹 HEADER + LOGO
+=========================================== */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 40px;
+    background-color: #fff;
+    border-bottom: 1px solid #ddd;
+    height: 90px;
+}
+
+.header-left,
+.header-right,
+.logo-container {
+    width: 33%;
+    display: flex;
+    align-items: center;
+}
+
+.header-left { justify-content: flex-start; }
+.header-right { justify-content: flex-end; }
+.logo-container { justify-content: center; }
+
+.menu-toggle {
+    background: none;
+    border: none;
+    font-size: 26px;
+    cursor: pointer;
+    color: var(--accent-color);
+    z-index: 999;
+    transition: 0.3s ease;
+}
+
+.menu-toggle:hover {
+    transform: scale(1.2);
+}
+
+.logo-text {
+    font-family: 'Dancing Script', cursive;
+    font-size: 38px;
+    color: var(--accent-color);
+    letter-spacing: 1px;
+}
+
+.book-direct {
+    font-size: 14px;
+    text-decoration: none;
+    color: var(--accent-color);
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+/* ===========================================
+   🔹 SIDEBAR
+=========================================== */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: -250px;
+    width: 220px;
+    height: 100%;
+    background: var(--primary-color);
+    color: white;
+    padding-top: 100px;
+    transition: 0.35s ease;
+    z-index: 1000;
+}
+
+.sidebar.active {
+    left: 0;
+}
+
+.sidebar a {
+    padding: 15px 25px;
+    color: #fff;
+    display: block;
+    font-size: 16px;
+    font-family: 'Dancing Script', cursive;
+    text-decoration: none;
+}
+
+.sidebar a:hover {
+    background-color: #948f7b;
+}
+
+/* ===========================================
+   🔹 BOOKING BAR
+=========================================== */
+.booking-bar-wrapper {
+    background-color: var(--background-color);
+    padding: 25px 0;
+}
+
+.booking-bar {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.booking-item {
+    flex: 1;
+}
+
+.label {
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.input-field {
+    position: relative;
+}
+
+.input-field input {
+    width: 100%;
+    height: 42px;
+    padding: 8px 36px 8px 12px;
+    border: 1px solid #ccc;
+    background: white;
+    font-size: 15px;
+    border-radius: 2px;
+}
+
+.input-field i {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 18px;
+}
+
+.find-room-btn {
+    height: 42px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    font-weight: 700;
+    padding: 0 20px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.find-room-btn:hover {
+    opacity: 0.8;
+}
+
+/* ===========================================
+   🔥 BANNER SPA – SANG TRỌNG
+=========================================== */
+.banner-text {
+    height: 420px;
+    background: url("../img/spa.jpg") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.banner-text .banner-title {
+    font-size: 62px;
+    font-family: 'Dancing Script', cursive;
+    color: white;
+    text-shadow: 0px 3px 10px black;
+}
+
+/* ===========================================
+   🔹 INTRO SECTION
+=========================================== */
+.text {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 30px;
+    background: white;
+    font-family: 'Dancing Script', cursive;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+    border-radius: 14px;
+    line-height: 1.7;
+    font-size: 20px;
+}
+
+.info-line {
+    font-weight: 600;
+    margin-top: 10px;
+    color: #444;
+}
+
+/* ===========================================
+   🔥 GRID DỊCH VỤ SPA – ĐẸP HƠN NHIỀU
+=========================================== */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 32px;
+    max-width: 1100px;
+    margin: 50px auto;
+}
+
+.service-card {
+    background: white;
+    padding-bottom: 10px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+.service-card img {
+    height: 230px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.service-info {
+    padding: 15px;
+}
+
+.service-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: black;
+}
+
+.service-price {
+    font-size: 16px;
+    color: #333;
+    margin-top: 5px;
+    font-weight: 600;
+}
+
+/* ===========================================
+   🔹 FOOTER
+=========================================== */
+.footer {
+    background-color: var(--background-color);
+    padding: 40px 60px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.footer-left .brand {
+    font-family: 'Dancing Script', cursive;
+    font-size: 36px;
+}
+
+.footer-middle a {
+    font-size: 16px;
+    text-decoration: none;
+    color: #333;
+}
+
+.footer-middle a:hover {
+    color: black;
+}
